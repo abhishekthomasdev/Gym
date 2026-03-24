@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>MULTIFITNESS | MEMBERSHIPS</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,800;0,900;1,800;1,900&amp;family=Manrope:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "tertiary-dim": "#edd13a",
+                        "on-background": "#ffffff",
+                        "on-surface-variant": "#adaaaa",
+                        "on-surface": "#ffffff",
+                        "surface": "#0e0e0e",
+                        "on-primary": "#516700",
+                        "outline": "#767575",
+                        "on-secondary-fixed": "#384400",
+                        "surface-dim": "#0e0e0e",
+                        "surface-container-lowest": "#000000",
+                        "secondary-fixed-dim": "#c3e14b",
+                        "primary-dim": "#beee00",
+                        "on-primary-fixed": "#3a4a00",
+                        "inverse-surface": "#fcf9f8",
+                        "tertiary": "#ffeea5",
+                        "inverse-primary": "#516700",
+                        "on-tertiary-container": "#5d5000",
+                        "primary-fixed": "#cafd00",
+                        "on-secondary-fixed-variant": "#516200",
+                        "error-container": "#b92902",
+                        "error": "#ff7351",
+                        "tertiary-container": "#fce047",
+                        "surface-tint": "#f3ffca",
+                        "primary": "#f3ffca",
+                        "on-tertiary-fixed": "#483d00",
+                        "surface-bright": "#2c2c2c",
+                        "on-secondary": "#485800",
+                        "background": "#0e0e0e",
+                        "primary-container": "#cafd00",
+                        "tertiary-fixed": "#fce047",
+                        "secondary-fixed": "#d1ef58",
+                        "surface-container-high": "#20201f",
+                        "inverse-on-surface": "#565555",
+                        "on-primary-container": "#4a5e00",
+                        "on-error-container": "#ffd2c8",
+                        "primary-fixed-dim": "#beee00",
+                        "on-error": "#450900",
+                        "error-dim": "#d53d18",
+                        "surface-container-highest": "#262626",
+                        "outline-variant": "#484847",
+                        "on-secondary-container": "#f1ffb5",
+                        "on-primary-fixed-variant": "#526900",
+                        "secondary-container": "#546500",
+                        "secondary-dim": "#c3e14b",
+                        "secondary": "#d1ef58",
+                        "on-tertiary-fixed-variant": "#685900",
+                        "surface-variant": "#262626",
+                        "surface-container": "#1a1a1a",
+                        "tertiary-fixed-dim": "#edd13a",
+                        "surface-container-low": "#131313",
+                        "on-tertiary": "#665800"
+                    },
+                    fontFamily: {
+                        "headline": ["Epilogue"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    },
+                    borderRadius: { "DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+</head>
+
+<body class="bg-surface text-on-surface font-body selection:bg-primary selection:text-on-primary">
+    <!-- TopNavBar -->
+    <nav
+        class="fixed top-0 w-full z-50 rounded-none bg-[#0e0e0e]/70 backdrop-blur-xl shadow-[0_32px_64px_-12px_rgba(0,0,0,0.5)] flex justify-between items-center px-8 py-4 w-full max-w-none">
+        <div class="font-['Epilogue'] font-black text-2xl italic tracking-tighter text-[#f3ffca]">MULTIFITNESS</div>
+        <div class="hidden md:flex gap-8 items-center"></div>
+        <a href="#membershipGrid" class="font-['Epilogue'] font-black uppercase tracking-tighter text-sm bg-primary text-on-primary px-6 py-2 active:scale-95 transition-transform hover:bg-[#f3ffca] hover:text-[#516700] transition-all duration-300">
+                JOIN NOW
+        </a>
+    </nav>
+    <div id="notification" class="fixed top-24 left-1/2 -translate-x-1/2 z-[110] hidden px-6 py-3 rounded-lg font-bold text-sm transition-all duration-300 ease-out"></div>
+    <main class="pt-24">
+        <!-- Hero Section -->
+        <section class="relative h-[614px] flex items-end overflow-hidden px-8 pb-16">
+            <div class="absolute inset-0 z-0">
+                <img alt="Athletic training background" class="w-full h-full object-cover grayscale opacity-40"
+                    data-alt="High contrast black and white gym equipment detail"
+                    src="gym.jpg" />
+                <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent"></div>
+            </div>
+            <div class="relative z-10 w-full">
+                <h1 class="font-headline font-black text-7xl md:text-9xl uppercase tracking-tighter leading-[0.8] mb-4">
+                    CHOOSE YOUR <br /> <span class="text-primary italic">WEAPON.</span>
+                </h1>
+                <p class="max-w-xl font-body text-on-surface-variant text-lg uppercase tracking-widest">
+                    NO CONTRACTS. NO EXCUSES. RAW PERFORMANCE GEAR AND ELITE COACHING.
+                </p>
+            </div>
+        </section>
+        <!-- Pricing Ticker -->
+        <div class="bg-primary py-4 overflow-hidden whitespace-nowrap border-y border-primary/20">
+            <div class="flex animate-marquee gap-12 items-center">
+                <span class="font-headline font-black text-on-primary text-2xl uppercase italic tracking-tighter">ELITE
+                    PERFORMANCE • NO LIMITS • MULTIFITNESS BRUTALISM • BREAK BOUNDARIES • </span>
+                <span class="font-headline font-black text-on-primary text-2xl uppercase italic tracking-tighter">ELITE
+                    PERFORMANCE • NO LIMITS • MULTIFITNESS BRUTALISM • BREAK BOUNDARIES • </span>
+                <span class="font-headline font-black text-on-primary text-2xl uppercase italic tracking-tighter">ELITE
+                    PERFORMANCE • NO LIMITS • MULTIFITNESS BRUTALISM • BREAK BOUNDARIES • </span>
+            </div>
+        </div>
+        <!-- Membership Grid -->
+        <section id="membershipGrid" class="px-8 py-24 bg-surface">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-0 border border-outline-variant/20">
+                <!-- Basic Tier -->
+                <div
+                    class="flex flex-col p-12 bg-surface border-r border-outline-variant/20 relative group overflow-hidden hover:shadow-[0_20px_40px_-10px_rgba(0,0,0,0.3)] hover:scale-[1.02] transition-all duration-300 cursor-pointer">
+                    <div
+                        class="absolute top-0 right-0 p-4 opacity-10 font-headline font-black text-8xl italic select-none">
+                        01</div>
+                    <div class="mb-12">
+                        <h3 class="font-headline font-black text-4xl uppercase tracking-tighter mb-2">BASIC</h3>
+                        <p class="font-body text-on-surface-variant text-sm uppercase tracking-widest">THE FOUNDATION
+                        </p>
+                    </div>
+                    <div class="mb-12">
+                        <span class="font-headline font-black text-6xl tracking-tighter">₹3,999</span>
+                        <span class="font-body text-on-surface-variant uppercase text-sm">/ month</span>
+                    </div>
+                    <ul class="flex-grow space-y-6 mb-16">
+                        <li class="flex items-center gap-4">
+                            <span class="material-symbols-outlined text-primary"
+                                style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            <span class="font-body uppercase text-sm tracking-wide">24/7 Access to Main Floor</span>
+                        </li>
+                        <li class="flex items-center gap-4 text-on-surface-variant">
+                            <span class="material-symbols-outlined"
+                                style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            <span class="font-body uppercase text-sm tracking-wide">Locker Room &amp; Showers</span>
+                        </li>
+                        <li class="flex items-center gap-4 text-on-surface-variant">
+                            <span class="material-symbols-outlined"
+                                style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            <span class="font-body uppercase text-sm tracking-wide">Basic Training App Access</span>
+                        </li>
+                        <li class="flex items-center gap-4 opacity-30 line-through">
+                            <span class="material-symbols-outlined">cancel</span>
+                            <span class="font-body uppercase text-sm tracking-wide">Group Classes</span>
+                        </li>
+                    </ul>
+                    <button
+                        onclick="openBasicModal()"
+                        class="w-full py-6 border-2 border-primary text-primary font-headline font-black uppercase tracking-tighter hover:bg-primary hover:text-on-primary transition-all duration-300 active:scale-95">
+                        SELECT BASIC
+                    </button>
+                </div>
+                <!-- Pro Tier (Highlighted) -->
+                <div
+                    class="flex flex-col p-12 bg-surface-container relative group overflow-hidden border-r border-outline-variant/20 hover:shadow-[0_20px_40px_-10px_rgba(202,253,0,0.2)] hover:scale-[1.02] transition-all duration-300 cursor-pointer">
+                    <div class="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none">
+                    </div>
+                    <div
+                        class="absolute top-0 right-0 p-4 opacity-20 text-primary font-headline font-black text-8xl italic select-none">
+                        02</div>
+                    <div class="mb-12 relative z-10">
+                        <div
+                            class="inline-block bg-primary text-on-primary px-3 py-1 font-headline font-black text-[10px] uppercase tracking-tighter mb-4">
+                            MOST POPULAR</div>
+                        <h3 class="font-headline font-black text-4xl uppercase tracking-tighter mb-2">PRO</h3>
+                        <p class="font-body text-on-surface-variant text-sm uppercase tracking-widest">THE STANDARD</p>
+                    </div>
+                    <div class="mb-12 relative z-10">
+                        <span class="font-headline font-black text-6xl tracking-tighter">₹6,999</span>
+                        <span class="font-body text-on-surface-variant uppercase text-sm">/ month</span>
+                    </div>
+                    <ul class="flex-grow space-y-6 mb-16 relative z-10">
+                        <li class="flex items-center gap-4">
+                            <span class="material-symbols-outlined text-primary"
+                                style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            <span class="font-body uppercase text-sm tracking-wide">All Basic Features</span>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <span class="material-symbols-outlined text-primary"
+                                style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            <span class="font-body uppercase text-sm tracking-wide">Unlimited Group Classes</span>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <span class="material-symbols-outlined text-primary"
+                                style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            <span class="font-body uppercase text-sm tracking-wide">1 Personal Assessment / Mo</span>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <span class="material-symbols-outlined text-primary"
+                                style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            <span class="font-body uppercase text-sm tracking-wide">Sauna &amp; Recovery Lounge</span>
+                        </li>
+                    </ul>
+                    <button
+                        onclick="openProModal()"
+                        class="w-full py-6 kinetic-gradient text-on-primary font-headline font-black uppercase tracking-tighter active:scale-95 transition-all shadow-[0_20px_40px_-10px_rgba(202,253,0,0.3)]">
+                        SELECT PRO
+                    </button>
+                </div>
+                <!-- Elite Tier -->
+                <div class="flex flex-col p-12 bg-surface relative group overflow-hidden hover:shadow-[0_20px_40px_-10px_rgba(0,0,0,0.3)] hover:scale-[1.02] transition-all duration-300 cursor-pointer">
+                    <div
+                        class="absolute top-0 right-0 p-4 opacity-10 font-headline font-black text-8xl italic select-none">
+                        03</div>
+                    <div class="mb-12">
+                        <h3 class="font-headline font-black text-4xl uppercase tracking-tighter mb-2">ELITE</h3>
+                        <p class="font-body text-on-surface-variant text-sm uppercase tracking-widest">NO LIMITS</p>
+                    </div>
+                    <div class="mb-12">
+                        <span class="font-headline font-black text-6xl tracking-tighter">₹11,999</span>
+                        <span class="font-body text-on-surface-variant uppercase text-sm">/ month</span>
+                    </div>
+                    <ul class="flex-grow space-y-6 mb-16">
+                        <li class="flex items-center gap-4">
+                            <span class="material-symbols-outlined text-primary"
+                                style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            <span class="font-body uppercase text-sm tracking-wide">All Pro Features</span>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <span class="material-symbols-outlined text-primary"
+                                style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            <span class="font-body uppercase text-sm tracking-wide">24/7 VIP Private Zone</span>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <span class="material-symbols-outlined text-primary"
+                                style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            <span class="font-body uppercase text-sm tracking-wide">Complimentary Supplements</span>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <span class="material-symbols-outlined text-primary"
+                                style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            <span class="font-body uppercase text-sm tracking-wide">Weekly PT Sessions (2x)</span>
+                        </li>
+                    </ul>
+                    <button
+                        onclick="openEliteModal()"
+                        class="w-full py-6 border-2 border-primary text-primary font-headline font-black uppercase tracking-tighter hover:bg-primary hover:text-on-primary transition-all duration-300 active:scale-95">
+                        SELECT ELITE
+                    </button>
+                </div>
+            </div>
+        </section>
+        <!-- Features Bento Grid -->
+        <section class="px-8 py-24 bg-surface-container-low">
+            <div class="mb-16">
+                <h2 class="font-headline font-black text-6xl uppercase tracking-tighter">THE MULTIFITNESS <br /><span
+                        class="kinetic-outline-text italic">EDGE</span></h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-4 md:grid-rows-2 gap-4 h-auto md:h-[600px]">
+                <div
+                    class="md:col-span-2 md:row-span-2 bg-surface-container relative overflow-hidden p-8 flex flex-col justify-end hover:bg-surface-container-low hover:scale-[1.02] transition-all duration-300 cursor-pointer group">
+                    <img alt="Powerlifting rack"
+                        class="absolute inset-0 w-full h-full object-cover opacity-30 grayscale group-hover:grayscale-0 group-hover:opacity-40 transition-all duration-500"
+                        data-alt="Industrial gym interior with heavy weights"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCx4EN3QwGM_IsapK4Sq-vdCEHv1_QgUoF7A-M95l798gnYvc6GhuC8U_FUz5KBJKSiS-GYrDpeXWRE3ZQJbPWm5rHMTQMwwaAVAvuym0TcRsoVDtJsbd2_SOwucxEV8XoHEOZ2i5p1vC1jb-iCmA88Jk7zCaZwQjw35ejrvlCCQmX-NXlbBYi-edR8ONR823LiHSBjWkhZp_HnqKYQSdATHaXPuLqbp81dmdFoh9yjS1DZWbk5P09PBmJJ--qfwZQBGivbCyqZvILg" />
+                    <h4 class="relative z-10 font-headline font-black text-3xl uppercase tracking-tighter mb-2 group-hover:text-primary transition-colors duration-300">RAW
+                        POWER FLOOR</h4>
+                    <p class="relative z-10 font-body text-on-surface-variant text-sm uppercase tracking-widest">30,000
+                        SQ FT OF COMPETITION-GRADE EQUIPMENT.</p>
+                </div>
+                <div
+                    class="md:col-span-2 bg-surface-container p-8 flex flex-col justify-center border-l-4 border-primary hover:border-l-8 hover:bg-surface-container-low hover:scale-[1.02] transition-all duration-300 cursor-pointer">
+                    <h4 class="font-headline font-black text-3xl uppercase tracking-tighter mb-2 hover:text-primary transition-colors duration-300">24/7 UNRESTRICTED</h4>
+                    <p class="font-body text-on-surface-variant text-sm uppercase tracking-widest">THE GRIND NEVER
+                        SLEEPS. ACCESS ANYTIME, ANYWHERE.</p>
+                </div>
+                <div class="bg-surface-container p-8 flex flex-col justify-center border-t-4 border-primary/40 hover:border-t-8 hover:border-primary hover:bg-surface-container-low hover:scale-[1.02] transition-all duration-300 cursor-pointer">
+                    <span class="material-symbols-outlined text-primary mb-4 text-4xl hover:scale-110 transition-transform duration-200">ecg_heart</span>
+                    <h4 class="font-headline font-black text-xl uppercase tracking-tighter hover:text-primary transition-colors duration-300">BIO-TRACKING</h4>
+                </div>
+                <div class="bg-surface-container p-8 flex flex-col justify-center border-t-4 border-primary/40 hover:border-t-8 hover:border-primary hover:bg-surface-container-low hover:scale-[1.02] transition-all duration-300 cursor-pointer">
+                    <span class="material-symbols-outlined text-primary mb-4 text-4xl hover:scale-110 transition-transform duration-200">ac_unit</span>
+                    <h4 class="font-headline font-black text-xl uppercase tracking-tighter hover:text-primary transition-colors duration-300">CRYO-RECOVERY</h4>
+                </div>
+            </div>
+        </section>
+        <!-- FAQ CTA -->
+        <section class="py-24 px-8 flex flex-col md:flex-row items-center justify-between gap-12 bg-surface">
+            <div class="max-w-2xl">
+                <h2 class="font-headline font-black text-5xl uppercase tracking-tighter mb-6">READY TO ASCEND?</h2>
+                <p class="font-body text-on-surface-variant text-lg uppercase tracking-widest leading-relaxed">
+                    JOIN THE ELITE RANKS. NO LONG-TERM LOCK-INS. CANCEL WITH 30 DAYS NOTICE. START YOUR EVOLUTION TODAY.
+                </p>
+            </div>
+            <div class="flex flex-col gap-4 w-full md:w-auto">
+                <button
+                    onclick="openTrialModal()"
+                    class="px-12 py-6 bg-primary text-on-primary font-headline font-black uppercase tracking-tighter text-xl active:scale-95 transition-all hover:shadow-[0_20px_40px_-10px_rgba(202,253,0,0.4)] hover:scale-105">
+                    START 7-DAY TRIAL
+                </button>
+                <button
+                    onclick="openFacilitiesModal()"
+                    class="px-12 py-6 border border-outline-variant text-on-surface font-headline font-black uppercase tracking-tighter text-xl hover:bg-surface-container hover:border-primary/50 hover:shadow-lg hover:scale-105 transition-all duration-300">
+                    VIEW ALL FACILITIES
+                </button>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Basic Membership Modal -->
+    <div id="basicModal" class="hidden fixed inset-0 bg-black/80 z-[100] flex items-center justify-center p-4">
+        <div class="bg-surface-container max-w-xl w-full border-2 border-outline-variant/20 p-8 relative max-h-[90vh] overflow-y-auto">
+            <!-- Close Button -->
+            <button 
+                onclick="closeBasicModal()"
+                class="absolute top-6 right-6 p-2 hover:bg-surface-container-low transition-colors hover:scale-110 active:scale-95 transition-all duration-200">
+                <span class="material-symbols-outlined text-2xl">close</span>
+            </button>
+            
+            <!-- Modal Header -->
+            <div class="mb-8">
+                <h2 class="font-headline font-black text-4xl uppercase tracking-tighter mb-2">BASIC MEMBERSHIP</h2>
+                <p class="font-body text-on-surface-variant text-sm uppercase tracking-widest">THE FOUNDATION</p>
+            </div>
+            
+            <!-- Price Section -->
+            <div class="mb-8 pb-8 border-b border-outline-variant/20">
+                <span class="font-headline font-black text-5xl tracking-tighter">₹3,999</span>
+                <span class="font-body text-on-surface-variant uppercase text-sm ml-2">/ month</span>
+                <p class="font-body text-on-surface-variant text-xs uppercase tracking-widest mt-3">BILLED MONTHLY • NO CONTRACT</p>
+            </div>
+            
+            <!-- Features List -->
+            <div class="mb-8">
+                <h3 class="font-headline font-black text-lg uppercase tracking-tighter mb-4">WHAT'S INCLUDED</h3>
+                <ul class="space-y-4">
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        <span class="font-body text-sm">24/7 Access to Main Floor</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        <span class="font-body text-sm">Locker Room & Showers</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        <span class="font-body text-sm">Basic Training App Access</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <!-- Form Section -->
+            <div class="mb-8 pb-8 border-b border-outline-variant/20">
+                <h3 class="font-headline font-black text-lg uppercase tracking-tighter mb-4">ENTER YOUR DETAILS</h3>
+                <div class="space-y-4">
+                    <input 
+                        type="text" 
+                        placeholder="Full Name" 
+                        class="w-full bg-surface px-4 py-3 border border-outline-variant/40 text-on-surface font-body text-sm focus:outline-none focus:border-primary transition-colors"
+                    />
+                    <input 
+                        type="email" 
+                        placeholder="Email Address" 
+                        class="w-full bg-surface px-4 py-3 border border-outline-variant/40 text-on-surface font-body text-sm focus:outline-none focus:border-primary transition-colors"
+                    />
+                    <input 
+                        type="tel" 
+                        placeholder="Phone Number" 
+                        class="w-full bg-surface px-4 py-3 border border-outline-variant/40 text-on-surface font-body text-sm focus:outline-none focus:border-primary transition-colors"
+                    />
+                </div>
+            </div>
+            
+            <!-- Action Buttons -->
+            <div class="flex gap-4">
+                <button 
+                    onclick="confirmBasicMembership()"
+                    class="flex-1 py-4 bg-primary text-on-primary font-headline font-black uppercase tracking-tighter text-sm hover:brightness-110 transition-all active:scale-95">
+                    CONFIRM MEMBERSHIP
+                </button>
+                <button 
+                    onclick="closeBasicModal()"
+                    class="flex-1 py-4 border-2 border-primary text-primary font-headline font-black uppercase tracking-tighter text-sm hover:bg-primary hover:text-on-primary transition-all active:scale-95">
+                    CANCEL
+                </button>
+            </div>
+            
+            <!-- Terms -->
+            <p class="font-body text-on-surface-variant text-xs uppercase tracking-widest mt-6 text-center">
+                By confirming, you agree to our Terms of Service. Cancel anytime with 30 days notice.
+            </p>
+        </div>
+    </div>
+
+    <!-- Pro Membership Modal -->
+    <div id="proModal" class="hidden fixed inset-0 bg-black/80 z-[100] flex items-center justify-center p-4">
+        <div class="bg-surface-container max-w-xl w-full border-2 border-outline-variant/20 p-8 relative max-h-[90vh] overflow-y-auto">
+            <!-- Close Button -->
+            <button 
+                onclick="closeProModal()"
+                class="absolute top-6 right-6 p-2 hover:bg-surface-container-low transition-colors hover:scale-110 active:scale-95 transition-all duration-200">
+                <span class="material-symbols-outlined text-2xl">close</span>
+            </button>
+            
+            <!-- Modal Header -->
+            <div class="mb-8">
+                <div class="inline-block bg-primary text-on-primary px-3 py-1 font-headline font-black text-[10px] uppercase tracking-tighter mb-4">MOST POPULAR</div>
+                <h2 class="font-headline font-black text-4xl uppercase tracking-tighter mb-2">PRO MEMBERSHIP</h2>
+                <p class="font-body text-on-surface-variant text-sm uppercase tracking-widest">THE STANDARD</p>
+            </div>
+            
+            <!-- Price Section -->
+            <div class="mb-8 pb-8 border-b border-outline-variant/20">
+                <span class="font-headline font-black text-5xl tracking-tighter">₹6,999</span>
+                <span class="font-body text-on-surface-variant uppercase text-sm ml-2">/ month</span>
+                <p class="font-body text-on-surface-variant text-xs uppercase tracking-widest mt-3">BILLED MONTHLY • NO CONTRACT</p>
+            </div>
+            
+            <!-- Features List -->
+            <div class="mb-8">
+                <h3 class="font-headline font-black text-lg uppercase tracking-tighter mb-4">WHAT'S INCLUDED</h3>
+                <ul class="space-y-4">
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        <span class="font-body text-sm">All Basic Features</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        <span class="font-body text-sm">Unlimited Group Classes</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        <span class="font-body text-sm">1 Personal Assessment / Mo</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        <span class="font-body text-sm">Sauna & Recovery Lounge</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <!-- Form Section -->
+            <div class="mb-8 pb-8 border-b border-outline-variant/20">
+                <h3 class="font-headline font-black text-lg uppercase tracking-tighter mb-4">ENTER YOUR DETAILS</h3>
+                <div class="space-y-4">
+                    <input 
+                        type="text" 
+                        placeholder="Full Name" 
+                        class="w-full bg-surface px-4 py-3 border border-outline-variant/40 text-on-surface font-body text-sm focus:outline-none focus:border-primary transition-colors"
+                    />
+                    <input 
+                        type="email" 
+                        placeholder="Email Address" 
+                        class="w-full bg-surface px-4 py-3 border border-outline-variant/40 text-on-surface font-body text-sm focus:outline-none focus:border-primary transition-colors"
+                    />
+                    <input 
+                        type="tel" 
+                        placeholder="Phone Number" 
+                        class="w-full bg-surface px-4 py-3 border border-outline-variant/40 text-on-surface font-body text-sm focus:outline-none focus:border-primary transition-colors"
+                    />
+                </div>
+            </div>
+            
+            <!-- Action Buttons -->
+            <div class="flex gap-4">
+                <button 
+                    onclick="confirmProMembership()"
+                    class="flex-1 py-4 bg-primary text-on-primary font-headline font-black uppercase tracking-tighter text-sm hover:brightness-110 transition-all active:scale-95">
+                    CONFIRM MEMBERSHIP
+                </button>
+                <button 
+                    onclick="closeProModal()"
+                    class="flex-1 py-4 border-2 border-primary text-primary font-headline font-black uppercase tracking-tighter text-sm hover:bg-primary hover:text-on-primary transition-all active:scale-95">
+                    CANCEL
+                </button>
+            </div>
+            
+            <!-- Terms -->
+            <p class="font-body text-on-surface-variant text-xs uppercase tracking-widest mt-6 text-center">
+                By confirming, you agree to our Terms of Service. Cancel anytime with 30 days notice.
+            </p>
+        </div>
+    </div>
+
+    <!-- Elite Membership Modal -->
+    <div id="eliteModal" class="hidden fixed inset-0 bg-black/80 z-[100] flex items-center justify-center p-4">
+        <div class="bg-surface-container max-w-xl w-full border-2 border-outline-variant/20 p-8 relative max-h-[90vh] overflow-y-auto">
+            <!-- Close Button -->
+            <button 
+                onclick="closeEliteModal()"
+                class="absolute top-6 right-6 p-2 hover:bg-surface-container-low transition-colors hover:scale-110 active:scale-95 transition-all duration-200">
+                <span class="material-symbols-outlined text-2xl">close</span>
+            </button>
+            
+            <!-- Modal Header -->
+            <div class="mb-8">
+                <h2 class="font-headline font-black text-4xl uppercase tracking-tighter mb-2">ELITE MEMBERSHIP</h2>
+                <p class="font-body text-on-surface-variant text-sm uppercase tracking-widest">NO LIMITS</p>
+            </div>
+            
+            <!-- Price Section -->
+            <div class="mb-8 pb-8 border-b border-outline-variant/20">
+                <span class="font-headline font-black text-5xl tracking-tighter">₹11,999</span>
+                <span class="font-body text-on-surface-variant uppercase text-sm ml-2">/ month</span>
+                <p class="font-body text-on-surface-variant text-xs uppercase tracking-widest mt-3">BILLED MONTHLY • NO CONTRACT</p>
+            </div>
+            
+            <!-- Features List -->
+            <div class="mb-8">
+                <h3 class="font-headline font-black text-lg uppercase tracking-tighter mb-4">WHAT'S INCLUDED</h3>
+                <ul class="space-y-4">
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        <span class="font-body text-sm">All Pro Features</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        <span class="font-body text-sm">24/7 VIP Private Zone</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        <span class="font-body text-sm">Complimentary Supplements</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        <span class="font-body text-sm">Weekly PT Sessions (2x)</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <!-- Form Section -->
+            <div class="mb-8 pb-8 border-b border-outline-variant/20">
+                <h3 class="font-headline font-black text-lg uppercase tracking-tighter mb-4">ENTER YOUR DETAILS</h3>
+                <div class="space-y-4">
+                    <input 
+                        type="text" 
+                        placeholder="Full Name" 
+                        class="w-full bg-surface px-4 py-3 border border-outline-variant/40 text-on-surface font-body text-sm focus:outline-none focus:border-primary transition-colors"
+                    />
+                    <input 
+                        type="email" 
+                        placeholder="Email Address" 
+                        class="w-full bg-surface px-4 py-3 border border-outline-variant/40 text-on-surface font-body text-sm focus:outline-none focus:border-primary transition-colors"
+                    />
+                    <input 
+                        type="tel" 
+                        placeholder="Phone Number" 
+                        class="w-full bg-surface px-4 py-3 border border-outline-variant/40 text-on-surface font-body text-sm focus:outline-none focus:border-primary transition-colors"
+                    />
+                </div>
+            </div>
+            
+            <!-- Action Buttons -->
+            <div class="flex gap-4">
+                <button 
+                    onclick="confirmEliteMembership()"
+                    class="flex-1 py-4 bg-primary text-on-primary font-headline font-black uppercase tracking-tighter text-sm hover:brightness-110 transition-all active:scale-95">
+                    CONFIRM MEMBERSHIP
+                </button>
+                <button 
+                    onclick="closeEliteModal()"
+                    class="flex-1 py-4 border-2 border-primary text-primary font-headline font-black uppercase tracking-tighter text-sm hover:bg-primary hover:text-on-primary transition-all active:scale-95">
+                    CANCEL
+                </button>
+            </div>
+            
+            <!-- Terms -->
+            <p class="font-body text-on-surface-variant text-xs uppercase tracking-widest mt-6 text-center">
+                By confirming, you agree to our Terms of Service. Cancel anytime with 30 days notice.
+            </p>
+        </div>
+    </div>
+
+    <!-- 7-Day Trial Modal -->
+    <div id="trialModal" class="hidden fixed inset-0 bg-black/80 z-[100] flex items-center justify-center p-4">
+        <div class="bg-surface-container max-w-xl w-full border-2 border-outline-variant/20 p-8 relative max-h-[90vh] overflow-y-auto">
+            <!-- Close Button -->
+            <button 
+                onclick="closeTrialModal()"
+                class="absolute top-6 right-6 p-2 hover:bg-surface-container-low transition-colors hover:scale-110 active:scale-95 transition-all duration-200">
+                <span class="material-symbols-outlined text-2xl">close</span>
+            </button>
+            
+            <!-- Modal Header -->
+            <div class="mb-8">
+                <div class="inline-block bg-primary text-on-primary px-3 py-1 font-headline font-black text-[10px] uppercase tracking-tighter mb-4">FREE TRIAL</div>
+                <h2 class="font-headline font-black text-4xl uppercase tracking-tighter mb-2">7-DAY TRIAL</h2>
+                <p class="font-body text-on-surface-variant text-sm uppercase tracking-widest">EXPERIENCE MULTIFITNESS</p>
+            </div>
+            
+            <!-- Trial Offer -->
+            <div class="mb-8 pb-8 border-b border-outline-variant/20">
+                <p class="font-body text-on-surface-variant text-lg mb-4">GET 7 DAYS OF UNLIMITED ACCESS</p>
+                <div class="bg-surface p-4 border-l-4 border-primary">
+                    <p class="font-body text-sm">✓ Full Access to All Facilities</p>
+                    <p class="font-body text-sm">✓ Unlimited Classes & Equipment</p>
+                    <p class="font-body text-sm">✓ Meet Our Coaching Staff</p>
+                    <p class="font-body text-sm">✓ No Credit Card Required</p>
+                </div>
+            </div>
+            
+            <!-- Features List -->
+            <div class="mb-8">
+                <h3 class="font-headline font-black text-lg uppercase tracking-tighter mb-4">TRIAL INCLUDES</h3>
+                <ul class="space-y-4">
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        <span class="font-body text-sm">24/7 Gym Access</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        <span class="font-body text-sm">All Classes & Facilities</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        <span class="font-body text-sm">Personal Orientation Session</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        <span class="font-body text-sm">Equipment & Locker Access</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <!-- Form Section -->
+            <div class="mb-8 pb-8 border-b border-outline-variant/20">
+                <h3 class="font-headline font-black text-lg uppercase tracking-tighter mb-4">ENTER YOUR DETAILS</h3>
+                <div class="space-y-4">
+                    <input 
+                        type="text" 
+                        placeholder="Full Name" 
+                        class="w-full bg-surface px-4 py-3 border border-outline-variant/40 text-on-surface font-body text-sm focus:outline-none focus:border-primary transition-colors"
+                    />
+                    <input 
+                        type="email" 
+                        placeholder="Email Address" 
+                        class="w-full bg-surface px-4 py-3 border border-outline-variant/40 text-on-surface font-body text-sm focus:outline-none focus:border-primary transition-colors"
+                    />
+                    <input 
+                        type="tel" 
+                        placeholder="Phone Number" 
+                        class="w-full bg-surface px-4 py-3 border border-outline-variant/40 text-on-surface font-body text-sm focus:outline-none focus:border-primary transition-colors"
+                    />
+                </div>
+            </div>
+            
+            <!-- Action Buttons -->
+            <div class="flex gap-4">
+                <button 
+                    onclick="confirmTrialSignup()"
+                    class="flex-1 py-4 bg-primary text-on-primary font-headline font-black uppercase tracking-tighter text-sm hover:brightness-110 transition-all active:scale-95">
+                    START MY TRIAL
+                </button>
+                <button 
+                    onclick="closeTrialModal()"
+                    class="flex-1 py-4 border-2 border-primary text-primary font-headline font-black uppercase tracking-tighter text-sm hover:bg-primary hover:text-on-primary transition-all active:scale-95">
+                    CANCEL
+                </button>
+            </div>
+            
+            <!-- Terms -->
+            <p class="font-body text-on-surface-variant text-xs uppercase tracking-widest mt-6 text-center">
+                Your 7-day trial starts immediately. No credit card required. No strings attached.
+            </p>
+        </div>
+    </div>
+
+    <!-- Facilities Modal -->
+    <div id="facilitiesModal" class="hidden fixed inset-0 bg-black/80 z-[100] flex items-center justify-center p-4">
+        <div class="bg-surface-container max-w-4xl w-full border-2 border-outline-variant/20 p-8 relative max-h-[90vh] overflow-y-auto">
+            <!-- Close Button -->
+            <button 
+                onclick="closeFacilitiesModal()"
+                class="absolute top-6 right-6 p-2 hover:bg-surface-container-low transition-colors hover:scale-110 active:scale-95 transition-all duration-200">
+                <span class="material-symbols-outlined text-2xl">close</span>
+            </button>
+            
+            <!-- Modal Header -->
+            <div class="mb-8">
+                <h2 class="font-headline font-black text-4xl uppercase tracking-tighter mb-2">OUR FACILITIES</h2>
+                <p class="font-body text-on-surface-variant text-sm uppercase tracking-widest">EQUIPMENT & EXPERTISE</p>
+            </div>
+            
+            <!-- Facilities Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+                <!-- Modern Cardio/Strength Machines -->
+                <div class="bg-surface p-6 border border-   -variant/20 hover:border-primary/50 hover:shadow-lg hover:scale-[1.02] transition-all duration-300">
+                    <div class="flex items-center gap-4 mb-4">
+                        <span class="material-symbols-outlined text-primary text-3xl hover:scale-110 transition-transform duration-200">fitness_center</span>
+                        <h3 class="font-headline font-black text-xl uppercase tracking-tighter">MODERN CARDIO/STRENGTH MACHINES</h3>
+                    </div>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-primary text-lg" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            <span class="font-body text-sm">State-of-the-art cardio equipment</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-primary text-lg" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            <span class="font-body text-sm">Free weights & resistance machines</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-primary text-lg" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            <span class="font-body text-sm">Olympic lifting platforms</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-primary text-lg" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            <span class="font-body text-sm">Functional training zones</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-primary text-lg" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            <span class="font-body text-sm">Recovery & mobility equipment</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Certified Trainers -->
+                <div class="bg-surface p-6 border border-outline-variant/20 hover:border-primary/50 hover:shadow-lg hover:scale-[1.02] transition-all duration-300">
+                    <div class="flex items-center gap-4 mb-4">
+                        <span class="material-symbols-outlined text-primary text-3xl hover:scale-110 transition-transform duration-200">school</span>
+                        <h3 class="font-headline font-black text-xl uppercase tracking-tighter">CERTIFIED TRAINERS</h3>
+                    </div>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-primary text-lg" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            <span class="font-body text-sm">NASM & ACE certified professionals</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-primary text-lg" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            <span class="font-body text-sm">Personal training specialists</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-primary text-lg" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            <span class="font-body text-sm">Group fitness instructors</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-primary text-lg" style="f   ont-variation-settings: 'FILL' 1;">check_circle</span>
+                            <span class="font-body text-sm">Nutrition & wellness coaches</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-primary text-lg" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            <span class="font-body text-sm">24/7 expert support available</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Additional Facilities -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                <div class="bg-surface p-4 border border-outline-variant/20 text-center hover:border-primary/50 hover:shadow-lg hover:scale-[1.05] transition-all duration-300 cursor-pointer">
+                    <span class="material-symbols-outlined text-primary text-2xl mb-2 block hover:scale-110 transition-transform duration-200">hot_tub</span>
+                    <h4 class="font-headline font-black text-sm uppercase tracking-tighter mb-1">RECOVERY LOUNGE</h4>
+                    <p class="font-body text-xs text-on-surface-variant">Sauna & cryotherapy</p>
+                </div>
+                <div class="bg-surface p-4 border border-outline-variant/20 text-center hover:border-primary/50 hover:shadow-lg hover:scale-[1.05] transition-all duration-300 cursor-pointer">
+                    <span class="material-symbols-outlined text-primary text-2xl mb-2 block hover:scale-110 transition-transform duration-200">shower</span>
+                    <h4 class="font-headline font-black text-sm uppercase tracking-tighter mb-1">LOCKER ROOMS</h4>
+                    <p class="font-body text-xs text-on-surface-variant">Premium amenities</p>
+                </div>
+                <div class="bg-surface p-4 border border-outline-variant/20 text-center hover:border-primary/50 hover:shadow-lg hover:scale-[1.05] transition-all duration-300 cursor-pointer">
+                    <span class="material-symbols-outlined text-primary text-2xl mb-2 block hover:scale-110 transition-transform duration-200">local_cafe</span>
+                    <h4 class="font-headline font-black text-sm uppercase tracking-tighter mb-1">PROTEIN BAR</h4>
+                    <p class="font-body text-xs text-on-surface-variant">Nutrition station</p>
+                </div>
+            </div>
+            
+            <!-- CTA Section -->
+            <div class="text-center">
+                <p class="font-body text-on-surface-variant text-sm uppercase tracking-widest mb-6">
+                    READY TO EXPERIENCE THE MULTIFITNESS DIFFERENCE?
+                </p>
+                <div class="flex gap-4 justify-center">
+                    <button 
+                        onclick="closeFacilitiesModal(); openTrialModal();"
+                        class="px-8 py-4 bg-primary text-on-primary font-headline font-black uppercase tracking-tighter text-sm hover:brightness-110 transition-all active:scale-95">
+                        START FREE TRIAL
+                    </button>
+                    <button 
+                        onclick="closeFacilitiesModal(); document.querySelector('.grid.grid-cols-1.md\\:grid-cols-3.gap-0').scrollIntoView({behavior: 'smooth'});"
+                        class="px-8 py-4 border-2 border-primary text-primary font-headline font-black uppercase tracking-tighter text-sm hover:bg-primary hover:text-on-primary transition-all active:scale-95">
+                        VIEW MEMBERSHIPS
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+    <!-- Footer -->
+    <footer
+        class="w-full rounded-none border-t border-[#484847]/20 bg-[#0e0e0e] flex flex-col md:flex-row justify-between items-center px-12 py-16 gap-8 w-full border-t border-[#484847]/20">
+        <div class="flex flex-col gap-4 items-center md:items-start">
+            <div class="font-['Epilogue'] font-extrabold text-xl text-[#f3ffca]">MULTIFITNESS</div>
+            <p class="font-['Manrope'] font-medium text-xs uppercase tracking-widest text-[#adaaaa]">© 2024 MULTIFITNESS
+                BRUTALISM. ALL RIGHTS RESERVED.</p>
+        </div>
+        <div class="flex flex-wrap justify-center gap-8">
+            <a class="font-['Manrope'] font-medium text-xs uppercase tracking-widest text-[#adaaaa] hover:text-[#f3ffca] transition-colors opacity-80 hover:opacity-100 hover:scale-105 transition-all duration-200" href="#">Privacy Policy</a>
+            <a class="font-['Manrope'] font-medium text-xs uppercase tracking-widest text-[#adaaaa] hover:text-[#f3ffca] transition-colors opacity-80 hover:opacity-100 hover:scale-105 transition-all duration-200" href="#">Terms of Service</a>
+            <a class="font-['Manrope'] font-medium text-xs uppercase tracking-widest text-[#adaaaa] hover:text-[#f3ffca] transition-colors opacity-80 hover:opacity-100 hover:scale-105 transition-all duration-200" href="#">Contact Us</a>
+            <a class="font-['Manrope'] font-medium text-xs uppercase tracking-widest text-[#adaaaa] hover:text-[#f3ffca] transition-colors opacity-80 hover:opacity-100 hover:scale-105 transition-all duration-200" href="#">Careers</a>
+        </div>
+    </footer>
+
+
+    <nav
+        class="fixed top-0 w-full z-50 bg-[#0e0e0e]/70 backdrop-blur-xl shadow-[0_32px_64px_-12px_rgba(0,0,0,0.5)] flex justify-between items-center px-8 py-4 max-w-none">
+        <div class="font-['Epilogue'] font-black text-2xl italic tracking-tighter text-[#f3ffca]">MULTIFITNESS</div>
+        <div class="hidden md:flex gap-8 items-center"></div>
+        <a href="#membershipGrid" class="font-['Epilogue'] font-black uppercase tracking-tighter text-sm px-6 py-2 bg-[#f3ffca] text-[#516700] hover:bg-[#cafd00] transition-all duration-300 active:scale-95">
+            JOIN NOW
+        </a>
+    </nav>
+    <main>
+        <!-- Hero Section -->
+        <section class="relative min-h-screen flex items-center justify-center overflow-hidden bg-surface">
+            <div class="absolute inset-0 z-0">
+                <img alt="Intense athlete training" class="w-full h-full object-cover opacity-50 grayscale"
+                    data-alt="Intense high contrast athlete lifting weights in a dark gym"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAK4f4FbSvSniRF-FRaceYDWy6-EucBWvPN5Nz_Xh9WBRLfw3ZzLsvBJsxC-imNdapN2VvshQY0oZP0CMODv7CcJF8L-9JeMbNGw7iyjcQNBCiJ-viuHs5JkSXZfm_2S_EA79E8wbG7Zhfxnm7t-y6w_DW91THF5cH23RRFF4aejCg7hwRcUtYJGCZNW8gsGN_asGIuhzsYhcYWXA72xru59ZN-Ie1L5kMlBsZyOyyJbrWJ5WFyFbvkIpP0Eoh_XlInFXoBFlIT6YN1" />
+                <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent"></div>
+            </div>
+            <div class="relative z-10 w-full px-8 md:px-24">
+                <div class="max-w-5xl">
+                    <h1
+                        class="font-headline font-black text-7xl md:text-[10rem] leading-[0.85] uppercase tracking-tighter mb-8">
+                        PUSH YOUR <br />
+                        <span class="text-primary italic">LIMITS</span>
+                    </h1>
+                    <div class="flex flex-col md:flex-row gap-8 items-start md:items-center">
+                        <p class="font-body text-xl md:text-2xl text-on-surface-variant max-w-xl">
+                            RARE ENERGY. RAW PERFORMANCE. THE ONLY BRUTALIST TRAINING FACILITY ENGINEERED FOR ELITE
+                            ATHLETES.
+                        </p>
+                        <button
+                            class="bg-primary text-on-primary px-12 py-6 font-headline font-black text-xl uppercase tracking-tighter flex items-center gap-4 hover:kinetic-gradient transition-all active:scale-95">
+                            START TRAINING
+                            <span class="material-symbols-outlined">arrow_forward</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Performance Ticker -->
+        <div class="bg-primary-container py-4 overflow-hidden whitespace-nowrap border-y border-outline-variant/20">
+            <div class="flex animate-marquee">
+                <div class="flex gap-12 items-center px-4">
+                    <span class="font-headline font-black text-2xl uppercase text-on-primary-container">NO
+                        EXCUSES</span>
+                    <span class="material-symbols-outlined text-on-primary-container"
+                        style="font-variation-settings: 'FILL' 1;">bolt</span>
+                    <span class="font-headline font-black text-2xl uppercase text-on-primary-container">24/7
+                        ACCESS</span>
+                    <span class="material-symbols-outlined text-on-primary-container"
+                        style="font-variation-settings: 'FILL' 1;">bolt</span>
+                    <span class="font-headline font-black text-2xl uppercase text-on-primary-container">ELITE
+                        COACHING</span>
+                    <span class="material-symbols-outlined text-on-primary-container"
+                        style="font-variation-settings: 'FILL' 1;">bolt</span>
+                    <span class="font-headline font-black text-2xl uppercase text-on-primary-container">MULTIFITNESS
+                        ENERGY</span>
+                    <span class="material-symbols-outlined text-on-primary-container"
+                        style="font-variation-settings: 'FILL' 1;">bolt</span>
+                    <!-- Duplicate for loop -->
+                    <span class="font-headline font-black text-2xl uppercase text-on-primary-container">NO
+                        EXCUSES</span>
+                    <span class="material-symbols-outlined text-on-primary-container"
+                        style="font-variation-settings: 'FILL' 1;">bolt</span>
+                    <span class="font-headline font-black text-2xl uppercase text-on-primary-container">24/7
+                        ACCESS</span>
+                    <span class="material-symbols-outlined text-on-primary-container"
+                        style="font-variation-settings: 'FILL' 1;">bolt</span>
+                    <span class="font-headline font-black text-2xl uppercase text-on-primary-container">ELITE
+                        COACHING</span>
+                    <span class="material-symbols-outlined text-on-primary-container"
+                        style="font-variation-settings: 'FILL' 1;">bolt</span>
+                </div>
+            </div>
+        </div>
+        <!-- Featured Classes (Asymmetric Layout) -->
+        <section class="py-24 px-8 md:px-24 bg-surface">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+                <h2 class="font-headline font-black text-5xl md:text-8xl uppercase tracking-tighter leading-none">
+                    ENGINEERED <br /> <span class="text-outline">CLASSES</span>
+                </h2>
+                <a class="font-label font-bold text-primary uppercase tracking-widest flex items-center gap-2 mb-2 group"
+                    href="#">
+                    VIEW ALL SESSIONS <span
+                        class="material-symbols-outlined group-hover:translate-x-2 transition-transform">trending_flat</span>
+                </a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+                <!-- Class 1: Large -->
+                <div
+                    class="md:col-span-8 group relative aspect-video md:aspect-auto h-[600px] overflow-hidden bg-surface-container">
+                    <img alt="Boxing class"
+                        class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 group-hover:scale-105"
+                        data-alt="High intensity boxing training session with punching bags"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1OMJ_zzUowCq9AnqdXpNQSe0H5Xi2eC-7U-JwSKQG8DGdXTama9nIXcoyNRNcwGO5ohNzC4Fk8DLRYixVoahjEJMiTO85N_RqmlGuZ83KkGNouUUnous0a_tre3q3HUoVIbEfnGjhYGOqcFVY1Cx-98AcaF-q0xZmSCnOJ6yt16yJJClRKwIq_kYhp5qqst1P2OCYngJ_ddMBnFLzBTs8Er3IASt9_01ZarWE28gLuLS_I4UkqyFNT2g2YL38kFkc8DpacjBFs8YV" />
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-90">
+                    </div>
+                    <div class="absolute bottom-0 left-0 p-12">
+                        <span
+                            class="bg-primary text-on-primary px-3 py-1 font-headline font-black text-xs uppercase mb-4 inline-block tracking-widest">ADVANCED</span>
+                        <h3 class="font-headline font-black text-6xl uppercase tracking-tighter text-white">BRUTAL
+                            BOXING</h3>
+                        <p class="text-on-surface-variant max-w-md mt-4 font-medium uppercase text-sm tracking-wider">
+                            High-intensity metabolic conditioning through tactical striking and footwork.</p>
+                    </div>
+                </div>
+                <!-- Class 2: Tall -->
+                <div class="md:col-span-4 flex flex-col gap-8">
+                    <div
+                        class="bg-surface-container p-8 h-full flex flex-col justify-between border-l-4 border-primary">
+                        <div>
+                            <h3 class="font-headline font-black text-4xl uppercase tracking-tighter mb-4">POWER LIFTING
+                            </h3>
+                            <p
+                                class="text-on-surface-variant font-medium uppercase text-xs tracking-widest leading-relaxed">
+                                Focus on the big three: Squat, Bench, and Deadlift. Scientific progression models only.
+                            </p>
+                        </div>
+                        <div class="mt-8">
+                            <img alt="Barbell lifting"
+                                class="w-full h-48 object-cover grayscale hover:grayscale-0 transition-all"
+                                data-alt="Close up of a heavy barbell being lifted in a dark gym"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4A9JBB-9jlziI148Ot_1l14HkUj66BcunjEqw1TK4N4frxChR4ObvI8u_dKjLNBhYfyOdr9A1RbrAFbsm-9XJgcu33xHbAOXKTUF66_X7AkSxgboDwY3A-N6Vy2V42GFDdaNq71cCCUxK8_Pp_4-Op4SiZFHIlrUYekO7YlUtNggrw2u8dIYizaqqOIzUgB7tuh3RHvrF57upIeYEYdSDq2OAzAL3SyI1CcikGBLkjAVOF42zQ_sDKRcb3Y1q5zBfc3ODKiQHJSsb" />
+                        </div>
+                    </div>
+                    <div class="bg-surface-container-high p-8 flex flex-col justify-center items-center text-center">
+                        <span class="material-symbols-outlined text-primary text-5xl mb-4">timer</span>
+                        <h4 class="font-headline font-black text-2xl uppercase">60 MINUTE HI-VOLTAGE</h4>
+                        <p class="text-on-surface-variant text-sm mt-2 uppercase tracking-tighter">Fast-paced functional
+                            circuits</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Membership Highlights (Bento Grid) -->
+        <section class="py-24 px-8 md:px-24 bg-surface-container-low scroll-mt-24">
+            <div class="text-center mb-20">
+                <h2 class="font-headline font-black text-6xl md:text-9xl uppercase tracking-tighter mb-4 leading-none">
+                    JOIN THE <span class="text-primary italic">CORE</span></h2>
+                <p class="text-on-surface-variant font-body text-xl uppercase tracking-widest">No contracts. No
+                    gimmicks. Just performance.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-1">
+                <!-- Plan 1 -->
+                <div
+                    class="bg-surface p-12 border border-outline-variant/10 hover:bg-surface-container transition-colors group">
+                    <span
+                        class="text-primary-dim font-headline font-black text-sm tracking-[0.2em] uppercase">ROOKIE</span>
+                    <h3 class="font-headline font-black text-5xl mt-6 mb-2">₹2,499<span
+                            class="text-lg text-on-surface-variant font-medium">/MO</span></h3>
+                    <ul class="mt-8 space-y-4 mb-12">
+                        <li class="flex items-center gap-3 font-medium uppercase text-xs tracking-widest"><span
+                                class="material-symbols-outlined text-primary text-lg">check</span> Full Gym Access</li>
+                        <li class="flex items-center gap-3 font-medium uppercase text-xs tracking-widest"><span
+                                class="material-symbols-outlined text-primary text-lg">check</span> 5 Classes Monthly
+                        </li>
+                        <li
+                            class="flex items-center gap-3 font-medium uppercase text-xs tracking-widest text-on-surface-variant/40">
+                            <span class="material-symbols-outlined text-lg">close</span> Nutrition Guide</li>
+                    </ul>
+                    <button
+                        class="w-full py-4 border-2 border-primary text-primary font-headline font-black uppercase tracking-tighter hover:bg-primary hover:text-on-primary transition-all" onclick="openBasicModal()">SELECT
+                        PLAN</button>
+                </div>
+                <!-- Plan 2 (Featured) -->
+                <div class="bg-primary p-12 relative overflow-hidden group">
+                    <div
+                        class="absolute -top-4 -right-8 bg-on-primary text-primary px-12 py-6 font-black uppercase text-xs rotate-45">
+                        MOST POPULAR</div>
+                    <span
+                        class="text-on-primary font-headline font-black text-sm tracking-[0.2em] uppercase">ELITE</span>
+                    <h3 class="font-headline font-black text-5xl mt-6 mb-2 text-on-primary">₹4,499<span
+                            class="text-lg text-on-primary/60 font-medium">/MO</span></h3>
+                    <ul class="mt-8 space-y-4 mb-12">
+                        <li
+                            class="flex items-center gap-3 font-medium uppercase text-xs tracking-widest text-on-primary">
+                            <span class="material-symbols-outlined text-lg">check</span> Unlimited Access</li>
+                        <li
+                            class="flex items-center gap-3 font-medium uppercase text-xs tracking-widest text-on-primary">
+                            <span class="material-symbols-outlined text-lg">check</span> Unlimited Classes</li>
+                        <li
+                            class="flex items-center gap-3 font-medium uppercase text-xs tracking-widest text-on-primary">
+                            <span class="material-symbols-outlined text-lg">check</span> Recovery Lounge</li>
+                        <li
+                            class="flex items-center gap-3 font-medium uppercase text-xs tracking-widest text-on-primary">
+                            <span class="material-symbols-outlined text-lg">check</span> Nutrition Plan</li>
+                    </ul>
+                    <button
+                        class="w-full py-4 bg-on-primary text-primary font-headline font-black uppercase tracking-tighter hover:bg-black transition-all" onclick="openEliteModal()">CHOOSE
+                        ELITE</button>
+                </div>
+                <!-- Plan 3 -->
+                <div
+                    class="bg-surface p-12 border border-outline-variant/10 hover:bg-surface-container transition-colors group">
+                    <span
+                        class="text-primary-dim font-headline font-black text-sm tracking-[0.2em] uppercase">PRO</span>
+                    <h3 class="font-headline font-black text-5xl mt-6 mb-2">₹6,999<span
+                            class="text-lg text-on-surface-variant font-medium">/MO</span></h3>
+                    <ul class="mt-8 space-y-4 mb-12">
+                        <li class="flex items-center gap-3 font-medium uppercase text-xs tracking-widest"><span
+                                class="material-symbols-outlined text-primary text-lg">check</span> Everything in Elite
+                        </li>
+                        <li class="flex items-center gap-3 font-medium uppercase text-xs tracking-widest"><span
+                                class="material-symbols-outlined text-primary text-lg">check</span> 1-on-1 Coaching</li>
+                        <li class="flex items-center gap-3 font-medium uppercase text-xs tracking-widest"><span
+                                class="material-symbols-outlined text-primary text-lg">check</span> Custom Gear Kit</li>
+                    </ul>
+                    <button
+                        class="w-full py-4 border-2 border-primary text-primary font-headline font-black uppercase tracking-tighter hover:bg-primary hover:text-on-primary transition-all" onclick="openProModal()">SELECT
+                        PLAN</button>
+                </div>
+            </div>
+        </section>
+        <!-- CTA Section -->
+        <section class="py-32 px-8 bg-surface overflow-hidden relative">
+            <div class="absolute inset-0 opacity-10 pointer-events-none overflow-hidden">
+                <span
+                    class="font-headline font-black text-[25vw] leading-none text-white opacity-10 absolute -bottom-20 -left-20">ENERGY</span>
+            </div>
+            <div class="relative z-10 flex flex-col items-center text-center">
+                <h2
+                    class="font-headline font-black text-5xl md:text-8xl uppercase tracking-tighter mb-8 max-w-4xl leading-tight">
+                    ARE YOU READY <br /> TO BECOME <span class="italic text-primary">MULTIFITNESS?</span>
+                </h2>
+                <div class="flex flex-col md:flex-row gap-4 w-full md:w-auto">
+                    <input
+                        class="bg-surface-container-lowest border border-outline-variant/30 px-8 py-6 text-white font-headline font-black text-lg focus:ring-0 focus:border-secondary transition-all w-full md:w-96"
+                        placeholder="YOUR EMAIL ADDRESS" type="email" />
+                    <button
+                        class="bg-primary text-on-primary px-12 py-6 font-headline font-black text-lg uppercase tracking-tighter hover:kinetic-gradient active:scale-95 transition-all">GET
+                        STARTED</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer
+        class="bg-[#0e0e0e] w-full border-t border-[#484847]/20 flex flex-col md:flex-row justify-between items-center px-12 py-16 gap-8">
+        <div class="flex flex-col items-center md:items-start gap-4">
+            <div class="font-['Epilogue'] font-extrabold text-xl text-[#f3ffca]">MULTIFITNESS</div>
+            <p class="font-['Manrope'] font-medium text-xs uppercase tracking-widest text-[#adaaaa]">© 2024 MULTIFITNESS
+                BRUTALISM. ALL RIGHTS RESERVED.</p>
+        </div>
+        <div class="flex gap-8 flex-wrap justify-center">
+            <a class="font-['Manrope'] font-medium text-xs uppercase tracking-widest text-[#adaaaa] hover:text-[#f3ffca] transition-colors opacity-80 hover:opacity-100"
+                href="#">Privacy Policy</a>
+            <a class="font-['Manrope'] font-medium text-xs uppercase tracking-widest text-[#adaaaa] hover:text-[#f3ffca] transition-colors opacity-80 hover:opacity-100"
+                href="#">Terms of Service</a>
+            <a class="font-['Manrope'] font-medium text-xs uppercase tracking-widest text-[#adaaaa] hover:text-[#f3ffca] transition-colors opacity-80 hover:opacity-100"
+                href="#">Contact Us</a>
+            <a class="font-['Manrope'] font-medium text-xs uppercase tracking-widest text-[#adaaaa] hover:text-[#f3ffca] transition-colors opacity-80 hover:opacity-100"
+                href="#">Careers</a>
+        </div>
+    </footer>
+
+</body>
+
+</html>
